@@ -1,0 +1,56 @@
+version: "3.1"
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+    - good morning
+    - good evening
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you later
+    - talk to you soon
+
+- intent: ask_movies_by_rating
+  examples: |
+    - give me movies with imdb rating more than 8
+    - show movies rated above 7
+    - list all movies with rating higher than 6
+    - any films rated more than 9
+    - movies having rating more than 7
+
+- intent: ask_movies_by_genre
+  examples: |
+    - show me movies from romance genre
+    - list comedy movies
+    - I want to watch a horror film
+    - what are the thriller movies
+    - display action movies
+
+- intent: ask_movies_by_description
+  examples: |
+    - movies about friendship
+    - films involving space exploration
+    - any movie with time travel
+    - show me crime-based movies
+    - find a movie about revenge
+
+- intent: ask_movie_duration
+  examples: |
+    - how long is Inception
+    - what's the duration of Titanic
+    - tell me the runtime of Avatar
+    - length of The Godfather
+    - duration for Interstellar
+
+- intent: ask_movie_info
+  examples: |
+    - tell me about Inception
+    - what's the plot of Avatar
+    - I want info about Titanic
+    - description of The Dark Knight
+    - details of Pulp Fiction

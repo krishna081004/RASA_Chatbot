@@ -1,0 +1,38 @@
+version: "3.1"
+
+rules:
+  - rule: Say hello anytime user greets
+    steps:
+      - intent: greet
+      - action: utter_greet
+
+  - rule: Say goodbye anytime user says goodbye
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - rule: Handle movie rating query
+    steps:
+      - intent: ask_movies_by_rating
+      - action: action_movies_by_rating
+
+  - rule: Handle movie genre query
+    steps:
+      - intent: ask_movies_by_genre
+      - action: action_movies_by_genre
+
+  - rule: Handle movie keyword description query
+    steps:
+      - intent: ask_movies_by_description
+      - action: action_movies_by_description
+
+  - rule: Handle movie duration query
+    steps:
+      - intent: ask_movie_duration
+      - action: action_movie_duration
+
+  - rule: Handle movie info query
+    steps:
+      - intent: ask_movie_info
+      - action: action_movies_by_title
+

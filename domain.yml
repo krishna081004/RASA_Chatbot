@@ -1,0 +1,53 @@
+version: "3.1"
+
+intents:
+  - ask_movies_by_rating
+  - ask_movies_by_genre
+  - ask_movies_by_description
+  - ask_movie_duration
+  - ask_movie_info
+  - greet
+  - goodbye
+
+entities:
+  - rating
+  - genre
+  - keyword
+  - title
+
+slots:
+  rating:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: rating
+  genre:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: genre
+  keyword:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: keyword
+  title:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: title
+
+responses:
+  utter_greet:
+    - text: "Hello! I can help you find movie info."
+  utter_goodbye:
+    - text: "Goodbye! Have a great day."
+  utter_no_results:
+    - text: "Sorry, I couldn't find any movies matching your request."
+
+actions:
+  - action_movies_by_rating
+  - action_movies_by_genre
+  - action_movies_by_description
+  - action_movie_duration
+  - action_movies_by_title
